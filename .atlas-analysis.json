@@ -1,0 +1,90 @@
+{
+  "projectType": "saas",
+  "projectName": "Café Adriani",
+  "projectDescription": "An internal web management system for a coffee distributor that digitalizes products, inventory, clients, invoicing, payments, collections, and executive reporting.",
+  "theme": "almond",
+  "primaryColor": "#d7a210",
+  "lightColor": "#7c6c24",
+  "darkColor": "#0a0805",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart", "installation"]
+          },
+          {
+            "group": "Architecture",
+            "pages": ["architecture/overview", "architecture/tech-stack", "architecture/project-structure"]
+          }
+        ]
+      },
+      {
+        "tab": "Features",
+        "groups": [
+          {
+            "group": "Dashboard",
+            "pages": ["features/dashboard"]
+          },
+          {
+            "group": "Catalog",
+            "pages": ["features/products", "features/inventory"]
+          },
+          {
+            "group": "Clients & Sales",
+            "pages": ["features/clients", "features/invoices", "features/sales"]
+          },
+          {
+            "group": "Finance",
+            "pages": ["features/payments", "features/accounts", "features/collections"]
+          },
+          {
+            "group": "Administration",
+            "pages": ["features/users", "features/administration"]
+          }
+        ]
+      },
+      {
+        "tab": "Deployment",
+        "groups": [
+          {
+            "group": "Deploy",
+            "pages": ["deployment/environment-variables", "deployment/vps", "deployment/vercel"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Executive dashboard with business metrics and date-range filters",
+    "Product and inventory management with real-time stock control",
+    "Client management organized by distribution zones and blocks",
+    "Invoice creation and management with grouped client view",
+    "Payment recording and reconciliation with invoice linkage",
+    "Collections module with direct WhatsApp integration for payment reminders",
+    "Excel report export filtered by date range",
+    "Real-time notifications via Socket.IO",
+    "Role-based user management and administration",
+    "Responsive UI built with React, Tailwind CSS, and shadcn/ui"
+  ],
+  "publicApiSurface": [
+    "GET /dashboard — Executive metrics with date range filter",
+    "GET /dashboard/clients-demand — Client demand data",
+    "POST /dashboard/export/v2 — Export dashboard report to Excel",
+    "GET /clients — List all clients",
+    "POST /clients — Create client",
+    "PUT /clients/:id — Update client",
+    "DELETE /clients/:id — Delete client",
+    "GET /invoices — List invoices (paginated)",
+    "POST /invoices — Create invoice",
+    "GET /products — List products",
+    "POST /products — Create product",
+    "GET /inventory — List inventory",
+    "POST /payments — Record payment",
+    "GET /collections — Collections with pending invoices",
+    "GET /users — List users",
+    "POST /auth/login — Authenticate user"
+  ]
+}
